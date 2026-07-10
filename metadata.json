@@ -1,0 +1,8 @@
+{
+  "name": "Remix: نظام الموارد البشرية - مصنع القدس",
+  "description": "نظام احترافي متكامل لإدارة الموارد البشرية، الموظفين، الحضور والانصراف، والإجازات لمصنع القدس للتقنيات البلاستيكية بمدينة السادات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
